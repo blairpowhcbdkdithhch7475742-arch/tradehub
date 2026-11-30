@@ -1,0 +1,6 @@
+[2026-11-27T08:14:22.401Z] server listening on 3000
+[2026-11-27T08:14:23.112Z] GET /health 127.0.0.1
+[2026-11-27T09:02:11.883Z] POST /api/sessions 10.0.1.22
+[2026-11-27T09:02:12.441Z] POST /api/ledger/deposit 10.0.1.22
+[2026-11-28T14:33:09.102Z] server listening on 3000
+[2026-11-29T11:19:54.220Z] GET /api/ledger/user/uid_a7f3 10.0.1.45

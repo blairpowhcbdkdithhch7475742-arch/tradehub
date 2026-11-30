@@ -1,0 +1,5 @@
+[2026-11-27T08:14:23.112Z] GET /health 127.0.0.1
+[2026-11-27T09:02:11.883Z] POST /api/sessions 10.0.1.22
+[2026-11-27T09:02:12.441Z] POST /api/ledger/deposit 10.0.1.22
+[2026-11-28T03:11:44.009Z] POST /api/chat/message 172.16.0.8
+[2026-11-29T11:19:54.220Z] GET /api/ledger/user/uid_a7f3 10.0.1.45

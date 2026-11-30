@@ -1,0 +1,4 @@
+[2026-11-27T12:44:01.330Z] Error: session expired
+    at Object.patch (/app/routes/sessions.js:28:11)
+[2026-11-28T16:02:55.771Z] TypeError: Cannot read properties of undefined (reading "uid")
+    at router.post (/app/routes/ledger.js:14:22)
