@@ -21,7 +21,7 @@ app.use(cors());
 app.use(express.json({ limit: "2mb" }));
 app.use(morgan("combined"));
 app.use(requestLogger);
-app.use("/static", express.static(path.join(__dirname, "public")));
+app.use(express.static(path.join(__dirname, "public")));
 app.use("/dist", express.static(path.join(__dirname, "dist")));
 
 app.use("/api/sessions", sessionRouter(db));
